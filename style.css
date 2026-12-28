@@ -1,0 +1,45 @@
+@font-face{font-family:Q;src:url(quran.woff2)}
+:root{--bg:#f8f3e8;--card:#fffdf8;--fg:#14233f;--green:#1d5a70;--deep:#14284b;--gold:#d8ab4e;--mute:#6b7280}
+.dark{--bg:#0b1322;--card:#152139;--fg:#f3eee2;--mute:#aab3c5}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,sans-serif;line-height:1.7}
+header{position:sticky;top:0;z-index:2;background:var(--deep);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:8px 18px}
+h1{margin:0;font-family:Q,serif;color:var(--gold)}
+main{padding:14px 14px 100px;animation:in .25s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+nav{position:fixed;bottom:10px;inset-inline:10px;display:flex;background:var(--deep);border-radius:22px;padding:6px}
+nav a{flex:1;text-align:center;color:#cfe3db;text-decoration:none;font-size:12px;border-radius:16px;padding:8px 0}
+nav a.on{background:var(--gold);color:var(--deep);font-weight:700}
+button,input,select{font:inherit;color:inherit;background:var(--card);border:0;border-radius:14px;padding:10px 14px;margin:4px;transition:transform .12s}
+button{background:color-mix(in srgb,var(--green) 16%,var(--card))}
+button:active,.row:active,.tile:active{transform:scale(.95)}
+input{width:calc(100% - 8px)}
+header button{color:#fff;background:#ffffff22}
+.row{display:block;background:var(--card);border-radius:18px;padding:14px 16px;margin:10px 0;color:inherit;text-decoration:none}
+.hero{background:linear-gradient(135deg,var(--green),var(--deep));color:#fff;border-radius:26px;padding:22px;text-align:center}
+.hero b{display:block;font-family:Q,serif;font-size:30px;color:var(--gold)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.tile{background:var(--card);border-radius:22px;padding:18px;text-align:center;text-decoration:none;color:inherit;transition:transform .12s}
+.tile i{display:block;font-size:36px;font-style:normal}
+.aya{font-family:Q,serif;font-size:var(--size,28px);line-height:2.3}
+.big{width:240px;height:240px;border-radius:50%;display:block;margin:24px auto;font-size:64px;background:radial-gradient(closest-side,var(--card) 84%,transparent 85%),conic-gradient(var(--gold) var(--p,0%),#8884 0)}
+.arrow{font-size:120px;text-align:center;color:var(--gold);transition:transform .2s}
+.ok{color:var(--green)}.bad{color:#d0453a;text-decoration:underline wavy}
+body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' fill='none' stroke='%23d8ab4e' stroke-opacity='.16'%3E%3Cpath d='M16 16h32v32H16zM32 9l23 23-23 23L9 32z'/%3E%3C/svg%3E")}
+.ic{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+header{padding-top:max(8px,env(safe-area-inset-top))}h1{font-size:26px;display:flex;gap:6px;align-items:center}
+header div{display:flex;gap:16px;align-items:center;color:#fff}header a{color:inherit;display:flex}
+#me{width:42px;height:42px;border-radius:50%;background:var(--gold) center/cover;border:2px solid #fff}
+main{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+nav{bottom:0;inset-inline:0;border-radius:24px 24px 0 0;padding-bottom:max(6px,env(safe-area-inset-bottom))}
+nav a .ic{display:block;margin:auto}nav a.on{background:none;color:var(--gold)}
+.row,.tile{box-shadow:0 3px 12px #14284b14;border:1px solid #d8ab4e33}
+.hero{background:linear-gradient(160deg,#1b5363,var(--deep))}.hero h2{margin:0;font-size:19px}.hero small{display:block;opacity:.75}
+.hero .row{background:#ffffff14;color:#fff;margin-bottom:0}
+.pill{display:inline-block;border:1px solid #d8ab4e88;border-radius:30px;padding:3px 16px;color:var(--gold)}
+.ring{position:relative;width:210px;margin:10px auto}.ring svg{width:100%;transform:rotate(-90deg);fill:none;stroke-width:7;stroke-linecap:round}
+.ring circle{stroke:#ffffff22}.ring circle+circle{stroke:var(--gold);transition:stroke-dasharray 1s}
+.ring div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center}
+.ring b{font-size:32px;color:var(--gold);direction:ltr}
+.tile{display:flex;flex-direction:column;align-items:center;min-width:0}.tile .ic{width:36px;height:36px;color:var(--gold)}.tile small{color:var(--mute)}
+section .row{box-shadow:none;border:0;padding:0}

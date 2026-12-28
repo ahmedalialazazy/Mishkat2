@@ -1,0 +1,19 @@
+{
+ "name": "mishkat",
+ "version": "0.3.0",
+ "private": true,
+ "dependencies": {
+  "@capacitor/core": "^6",
+  "@capacitor/android": "^6",
+  "@capacitor/geolocation": "^6",
+  "@capacitor/local-notifications": "^6",
+  "@fontsource/amiri-quran": "^5",
+  "@capacitor-community/speech-recognition": "^6"
+ },
+ "devDependencies": {
+  "@capacitor/cli": "^6"
+ },
+ "scripts": {
+  "capacitor:sync:after": "node patch.js"
+ }
+}
